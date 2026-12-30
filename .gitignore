@@ -1,10 +1,21 @@
-# created by virtualenv automatically
+# Virtual environment
 .venv/
 venv/
+
+# Environment variables
 .env
 .env.*
+
+# PyCharm settings
 .idea/
+
+# Python cache
 __pycache__/
-*.py[cod]
+*.pyc
+*.pyo
+
+# Testing
 .pytest_cache/
+
+# Log files
 *.log
